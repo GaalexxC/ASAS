@@ -153,7 +153,7 @@ case $SELECTNGINX in
        mkdir $CURDIR/source
        cd $CURDIR/source
        package() {
-         printf "apt --yes install build-essential libpcre3 libpcre3-dev zlib1g-dev libxslt1-dev libgd-dev libgeoip-dev libperl-dev libssl-dev fcgiwrap spawn-fcgi sudo"
+         printf "apt --yes install build-essential libpcre2-8-0 libpcre2-dev zlib1g-dev libxslt1-dev libgd-dev libgeoip-dev libperl-dev libssl-dev fcgiwrap spawn-fcgi sudo"
        }
        systemInstaller
        wgetURL() {
